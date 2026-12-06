@@ -1,0 +1,6 @@
+{
+  "name": "SpeakX",
+  "description": "Minimalist end-to-end encrypted walkie-talkie for real-time voice messaging via Wi-Fi, Bluetooth, and nearby sensors.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
